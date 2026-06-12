@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="te">
+<head>
+    <meta charset="UTF-8">
+    <title>Passport Photo Pro Tool</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Passport Photo Studio</h2>
+    
+    <div class="tabs">
+        <button class="tab-btn active" onclick="openTab('edit-tab')">Step 1: Edit Photo</button>
+        <button class="tab-btn" onclick="openTab('sheet-tab')">Step 2: Print Sheet (4x6)</button>
+    </div>
+
+    <div id="edit-tab" class="tab-content active">
+        <input type="file" id="upload" accept="image/*">
+        <div class="edit-area">
+            <div class="img-box">
+                <img id="image-to-edit" style="max-width: 100%;">
+            </div>
+            <div class="preview-box">
+                <p>Preview:</p>
+                <canvas id="edit-canvas"></canvas>
+            </div>
+        </div>
+        <button id="processBtn">Apply Blue Background & Crop</button>
+    </div>
+
+    <div id="sheet-tab" class="tab-content">
+        <p>Step 1 lo edit chesina photo ikkada 8 copies ga print avthundi.</p>
+        <canvas id="sheet-canvas"></canvas>
+        <br>
+        <button id="downloadSheetBtn">Download 4x6 Sheet</button>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.13/cropper.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
